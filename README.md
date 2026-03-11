@@ -62,7 +62,7 @@ HarmonyOS NEXT 空工程模板生成器，可从零创建标准的 Stage 模型 
 ## 目录结构
 
 ```
-harmony-skills/
+harmony-sdk-skills/
 ├── CHANGELOG.md              # 变更日志
 ├── README.md                 # 本文件（中文）
 ├── README_EN.md              # English README
@@ -82,15 +82,15 @@ harmony-skills/
 
 ```bash
 git clone <本仓库地址>
-cd harmony-skills
+cd harmony-sdk-skills
 ```
 
 ### 1. 从 Release 下载（可选）
 
-你也可以直接从 Release 下载附件 `harmony-skills.zip`，然后解压使用：
+你也可以直接从 Release 下载附件 `harmony-sdk-skills.zip`，然后解压使用：
 
 ```bash
-unzip harmony-skills.zip
+unzip harmony-sdk-skills.zip
 cd skills
 ```
 

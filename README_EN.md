@@ -62,7 +62,7 @@ A HarmonyOS NEXT empty project template generator that creates a standard Stage 
 ## Directory Structure
 
 ```
-harmony-skills/
+harmony-sdk-skills/
 ├── CHANGELOG.md              # Changelog
 ├── README.md                 # Chinese README
 ├── README_EN.md              # This file (English)
@@ -82,15 +82,15 @@ harmony-skills/
 
 ```bash
 git clone <repository-url>
-cd harmony-skills
+cd harmony-sdk-skills
 ```
 
 ### 1. Download from Release (Optional)
 
-You can also download the `harmony-skills.zip` attachment from the Release page, then extract and use it:
+You can also download the `harmony-sdk-skills.zip` attachment from the Release page, then extract and use it:
 
 ```bash
-unzip harmony-skills.zip
+unzip harmony-sdk-skills.zip
 cd skills
 ```
 
