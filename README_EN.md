@@ -111,14 +111,14 @@ Link or copy the `baidu-map-harmonyos-sdk`, `harmony-arkts-dev-assistant`, and `
 
 **Cursor**
 
-- Skills directory is typically: `~/.cursor/skills/`
+- Skills directory is typically: `~/.cursor/skills-cursor/`
 - Register via symlink (recommended):
   ```bash
-  ln -sfn "$(pwd)/skills/baidu-map-harmonyos-sdk" ~/.cursor/skills/baidu-map-harmonyos-sdk
-  ln -sfn "$(pwd)/skills/harmony-arkts-dev-assistant" ~/.cursor/skills/harmony-arkts-dev-assistant
-  ln -sfn "$(pwd)/skills/harmony-empty-project" ~/.cursor/skills/harmony-empty-project
+  ln -sfn "$(pwd)/skills/baidu-map-harmonyos-sdk" ~/.cursor/skills-cursor/baidu-map-harmonyos-sdk
+  ln -sfn "$(pwd)/skills/harmony-arkts-dev-assistant" ~/.cursor/skills-cursor/harmony-arkts-dev-assistant
+  ln -sfn "$(pwd)/skills/harmony-empty-project" ~/.cursor/skills-cursor/harmony-empty-project
   ```
-- Or directly copy the folders under `skills/` to `~/.cursor/skills/`.
+- Or directly copy the folders under `skills/` to `~/.cursor/skills-cursor/`.
 
 ### 3. Use in Conversations
 

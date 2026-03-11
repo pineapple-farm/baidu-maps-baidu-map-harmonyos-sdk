@@ -111,14 +111,14 @@ cd skills
 
 **Cursor**
 
-- Skills 目录一般为：`~/.cursor/skills/`
+- Skills 目录一般为：`~/.cursor/skills-cursor/`
 - 注册（软链，推荐）：
   ```bash
-  ln -sfn "$(pwd)/skills/baidu-map-harmonyos-sdk" ~/.cursor/skills/baidu-map-harmonyos-sdk
-  ln -sfn "$(pwd)/skills/harmony-arkts-dev-assistant" ~/.cursor/skills/harmony-arkts-dev-assistant
-  ln -sfn "$(pwd)/skills/harmony-empty-project" ~/.cursor/skills/harmony-empty-project
+  ln -sfn "$(pwd)/skills/baidu-map-harmonyos-sdk" ~/.cursor/skills-cursor/baidu-map-harmonyos-sdk
+  ln -sfn "$(pwd)/skills/harmony-arkts-dev-assistant" ~/.cursor/skills-cursor/harmony-arkts-dev-assistant
+  ln -sfn "$(pwd)/skills/harmony-empty-project" ~/.cursor/skills-cursor/harmony-empty-project
   ```
-- 或直接把 `skills/` 下的文件夹复制到 `~/.cursor/skills/` 下。
+- 或直接把 `skills/` 下的文件夹复制到 `~/.cursor/skills-cursor/` 下。
 
 ### 3. 在对话中使用
 
