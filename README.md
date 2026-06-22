@@ -131,3 +131,7 @@ cd skills
 ## 许可证
 
 本项目为百度内部项目，仅供授权使用。
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/baidu-maps/baidu-map-harmonyos-sdk.svg)](https://skill-history.com/baidu-maps/baidu-map-harmonyos-sdk)
